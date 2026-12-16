@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Павел Потапов — графический дизайнер</title>
+<meta name="description" content="Портфолио Павла Потапова. Айдентика, полиграфия и наружная реклама. Профиль, опыт и контакты.">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="mark.svg">
+<link rel="preload" href="manrope.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="knot.webp" as="image">
+<link rel="stylesheet" href="style.css">
+<script src="projects.js" defer></script>
+<script src="main.js" defer></script>
+</head>
+<body id="top">
+<header class="bar">
+ <a class="brand" href="#top"><img src="mark.svg" height="27" width="27" alt="">Павел Потапов</a>
+ <nav id="nav" aria-label="Основное меню">
+   <a href="#projects">Проекты</a><a href="#about">Обо мне</a><a href="#contact">Контакты</a><a href="Pavel-Potapov-CV.pdf" target="_blank" rel="noopener">Резюме</a>
+ </nav>
+ <a class="pill white chat" href="https://t.me/potapas86" target="_blank" rel="noopener">Связаться</a>
+ <button class="menu" aria-label="Меню" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
+</header>
+<main>
+<section class="hero wrap" aria-labelledby="name">
+ <div class="meta small"><span>Айдентика · Полиграфия · Наружная реклама</span></div>
+ <div class="stage">
+  <div class="heroIdentity"><h1 id="name"><span>Павел</span> <span>Потапов</span></h1><p class="profession">Графический дизайнер</p></div>
+  <div class="art"><img src="knot.webp" alt="" width="1280" height="1280" fetchpriority="high"></div>
+ </div>
+ <div class="intro">
+  <p>Создаю фирменный стиль и графику для печати&nbsp;— от&nbsp;визиток и&nbsp;мерча до&nbsp;вывесок и&nbsp;городской навигации.</p>
+  <div class="actions">
+   <a class="pill white" href="#projects"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><rect x="1" y="1" width="6" height="6" rx="1"/><rect x="9" y="1" width="6" height="6" rx="1"/><rect x="1" y="9" width="6" height="6" rx="1"/><rect x="9" y="9" width="6" height="6" rx="1"/></svg>Смотреть проекты</a>
+   <a class="pill" href="Pavel-Potapov-CV.pdf" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2h7l5 5v11H4zM11 2v5h5M7 11h6M7 14h4"/></svg>Резюме PDF</a>
+  </div>
+ </div>
+</section>
+<section class="wrap profile reveal">
+ <h2 class="small">Профиль</h2>
+ <p class="statement">Начинаю с того, где человек увидит дизайн. На&nbsp;вывеске важна читаемость с&nbsp;другой стороны улицы, на&nbsp;футболке&nbsp;— как ляжет принт. Проверяю макет в&nbsp;масштабе и&nbsp;готовлю файлы под конкретный способ печати.</p>
+</section>
+<section id="projects" aria-labelledby="workTitle">
+ <div class="wrap sectionHead"><h2 id="workTitle">Избранные проекты</h2>
+ <div class="viewSwitch" role="group" aria-label="Вид проектов">
+   <button id="galleryMode" aria-pressed="true" aria-label="Галерея" title="Галерея"><svg width="23" height="20" viewBox="0 0 23 20" stroke="currentColor" fill="none" stroke-width="1.5" aria-hidden="true"><rect x="7" y="2" width="9" height="16" rx="1"/><path d="M4 4H1v12h3M19 4h3v12h-3"/></svg></button>
+   <button id="listMode" aria-pressed="false" aria-label="Список" title="Список"><svg width="21" height="20" viewBox="0 0 21 20" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M1 4h19M1 10h19M1 16h19"/></svg></button>
+ </div></div>
+ <p class="wrap note" id="galleryNote"></p>
+ <div id="gallery" role="region" aria-label="Карусель проектов">
+  <div class="scene" tabindex="0" aria-label="Листайте перетаскиванием или клавишами влево и вправо"><div id="ring"></div></div>
+  <div class="wrap galleryBar">
+    <button class="current" aria-live="polite"></button>
+    <div class="controls"><button id="prev" aria-label="Предыдущий проект"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="m11 3-6 6 6 6"/></svg></button><button id="next" aria-label="Следующий проект"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="m7 3 6 6-6 6"/></svg></button></div>
+  </div>
+ </div>
+ <div id="index" class="wrap" hidden></div>
+</section>
+<section id="about" class="wrap">
+ <div class="aboutTop reveal">
+  <h2>Обо мне</h2>
+  <p>Я Павел, графический дизайнер из&nbsp;Ханты-Мансийска. Работаю с&nbsp;полиграфией и&nbsp;наружной рекламой. Знаю производство изнутри, поэтому ещё на&nbsp;этапе эскиза учитываю материал, способ печати и&nbsp;монтаж.</p>
+ </div>
+ <div class="row"><h3 class="small">Опыт работы</h3>
+  <div class="jobs">
+   <details open><summary>RedCatHM</summary><p>40–60 макетов в месяц для наружной рекламы и полиграфии. Работа над проектами от визуализации и подготовки файлов до печати и монтажа.</p></details>
+   <details><summary>ЮграПринт<span>Менеджер-дизайнер</span></summary><p>Обсуждал задачи с заказчиками, разрабатывал и согласовывал макеты, готовил файлы к печати.</p></details>
+   <details><summary>АРТ-реклама<span>Дизайнер-консультант</span></summary><p>Консультировал клиентов, создавал макеты, занимался печатью и работал на лазерном станке и оборудовании с ЧПУ.</p></details>
+  </div>
+ </div>
+ <div class="row"><h3 class="small">Инструменты</h3><div class="tools"><span>CorelDRAW</span><span>Adobe Illustrator</span><span>Photoshop</span><span>InDesign</span><span>ИИ</span></div></div>
+ <div class="row"><h3 class="small">Образование</h3><p>Skillbox, курс «Графический дизайнер», 2024</p></div>
+</section>
+<section id="contact" class="wrap">
+ <div class="contactHead"><img src="mark.svg" width="64" height="64" alt=""><span class="small">Открыт к предложениям</span></div>
+ <h2 class="reveal">Обсудим проект?</h2>
+ <div class="end"><div class="channels"><a class="handle" href="https://t.me/potapas86" target="_blank" rel="noopener"><span class="small">Telegram</span> @potapas86</a><a class="handle" href="tel:+79044652535"><span class="small">Телефон</span> +7 (904) 465-25-35</a></div><div class="actions"><a class="pill white" href="https://t.me/potapas86" target="_blank" rel="noopener">Написать в Telegram</a><a class="pill" href="Pavel-Potapov-CV.pdf" download>Скачать резюме</a></div></div>
+</section>
+</main>
+<footer class="wrap small"><span>© 2026 Павел Потапов</span><a href="#top">Наверх</a></footer>
+<dialog id="detail" aria-labelledby="projectTitle">
+ <div class="dialogBar"><span class="small" id="type"></span><div id="caseTools" hidden>
+   <div role="group" aria-label="Вид иллюстраций" class="caseSwitch">
+    <button id="mounted" aria-pressed="true">Фото<span> после монтажа</span></button>
+    <button id="layouts" aria-pressed="false">Макеты</button>
+   </div>
+   <a class="pdfLink" download>Скачать PDF</a>
+ </div><button id="close" aria-label="Закрыть" autofocus>×</button></div>
+ <div class="caseContent"><h2 id="projectTitle"></h2><p id="description"></p><div id="visuals"></div><button id="another" class="pill white">Следующий проект</button></div>
+</dialog>
+<dialog id="zoom" aria-label="Увеличенное изображение">
+ <button aria-label="Закрыть изображение" autofocus>×</button><img alt=""><p></p>
+</dialog>
+</body></html>
